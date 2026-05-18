@@ -1,0 +1,21 @@
+* { 
+	margin: 0
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	display: flex;
+	justify-content: center;
+}
+
+.form-container {
+	width: 100%
+	display: flex;
+	width: 100%
+	flex-direction: column;
+	max-width: 450 px;
+	padding: 60px 40px;
+	
+}
+
